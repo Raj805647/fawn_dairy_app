@@ -111,7 +111,7 @@ class SignInScreen extends StatelessWidget {
               Align(
                 alignment: Alignment.centerRight,
                 child: GestureDetector(
-                  onTap: () {},
+                  onTap: ()=> provider.navigateTo(context, RouteNames.forgotPasswordScreen),
                   child: const Text(
                     "Forgot password?",
                     style: TextStyle(

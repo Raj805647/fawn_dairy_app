@@ -2,6 +2,7 @@ import 'package:fawn_dairy_app/features/screens/ai/ai_screen.dart';
 import 'package:fawn_dairy_app/features/screens/leads/lead_screen.dart';
 import 'package:fawn_dairy_app/features/screens/task/task_screen.dart';
 
+import '../features/auth/forgot_password/forgot_password_screen.dart';
 import '../features/auth/onboarding/onboarding_screen.dart';
 import '../features/auth/sign_in/sign_in_screen.dart';
 import '../features/auth/sign_up/sign_up_screen.dart';
@@ -34,6 +35,10 @@ class AppRoutes {
       GoRoute(
         path: RouteNames.signUpScreen,
         builder: (context, state) => const SignUpScreen(),
+      ),
+      GoRoute(
+        path: RouteNames.forgotPasswordScreen,
+        builder: (context, state) => const ForgotPasswordScreen(),
       ),
 
       //screens

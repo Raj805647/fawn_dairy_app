@@ -4,6 +4,7 @@ class RouteNames {
   static const String signInScreen = "/signInScreen";
   static const String signUpScreen = "/signUpScreen";
   static const String onBoardingScreen = "/onBoardingScreen";
+  static const String forgotPasswordScreen = "/forgotPasswordScreen";
 
   //individual Screens
   static const String bottomNavigationScreen = "/bottomNavigationScreen";
